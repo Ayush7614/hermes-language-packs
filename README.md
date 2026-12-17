@@ -4,7 +4,7 @@ Translations for [Hermes Agent](https://github.com/NousResearch/hermes-agent). T
 
 ## Using a pack
 
-While this repository is internal, installation requires repository access. On builds with the on-demand catalog integration, select a language in Settings or use `hermes config set display.language de`. Listing options does not install anything. Missing messages fall back to English.
+No GitHub sign-in is required. On builds with the on-demand catalog integration, select a language in Settings or use `hermes config set display.language de`. Listing options does not install anything. Missing messages fall back to English.
 
 For a manual install on a compatible build, use `hermes plugins install NousResearch/hermes-language-packs` and enable the plugin. Desktop and dashboard support require the corresponding Hermes clients. This repository does not publish an update to those clients by itself.
 

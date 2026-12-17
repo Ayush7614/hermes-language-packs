@@ -293,7 +293,8 @@ def main() -> None:
     (ROOT / "report").mkdir(exist_ok=True)
     (ROOT / "report" / f"{head_sha[:12]}.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     changed = total["translated"] + total["reused"] + total["deleted"]
-    if changed and not args.dry_run:
+    # Record completed runs even when every candidate was rejected. Only catalog edits bump the version.
+    if not args.dry_run:
         (ROOT / ".source-sha").write_text(head_sha + "\n")
     message = (f"i18n: sync from hermes-agent@{head_sha[:10]} (+{total['translated']} translated, "
                f"{total['reused']} reused, -{total['deleted']} deleted, {total['skipped']} skipped)")

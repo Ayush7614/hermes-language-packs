@@ -37,6 +37,24 @@ def surfaces(core=None, tui=None):
     return {"core": core or {}, "tui": tui or {}, "desktop": {}, "web": {}}
 
 
+@pytest.mark.parametrize("preview", [True, False])
+def test_rejected_batch_checkpoints_only_after_live_run(env, monkeypatch, preview):
+    pack, calls, replies = env
+    replies["refuse"] = {"DE(Save)": "not German"}
+    checkpoint = sync.ROOT / ".source-sha"
+    checkpoint.write_text("a" * 40)
+    (sync.ROOT / "config.yaml").write_text(yaml.safe_dump(dict(CONFIG, reference_languages=[])))
+    monkeypatch.setattr(sync, "resolve", lambda core, ref: "b" * 40)
+    monkeypatch.setattr(sync, "english", lambda core, sha: surfaces({"save": "Save"}))
+    monkeypatch.setattr(sync.sys, "argv", ["sync", "--core", "."] + (["--dry-run"] if preview else []))
+    with pytest.raises(SystemExit) as result:
+        sync.main()
+    assert result.value.code == 0
+    assert checkpoint.read_text().strip() == ("a" if preview else "b") * 40
+    assert len(calls["judge"]) == (0 if preview else 3)
+    assert not load_pack(pack, "de", "core")
+
+
 def run(pack, head, base, references=None):
     result = sync.sync_language("de", CONFIG, head, base, references or {}, dry_run=False)
     return result, load_pack(pack, "de", "core"), load_pack(pack, "de", "tui")

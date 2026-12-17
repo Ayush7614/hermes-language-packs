@@ -7,7 +7,7 @@ translator_model: "~deepseek/deepseek-flash-latest"
 judge_model: "anthropic/claude-sonnet-5.5"
 max_retries: 2
 batch_size: 40
-max_keys_per_language: 40
+max_keys_per_language: 8
 
 # Translated first, then shown to every other language as context for the same key.
 reference_languages: [de, fr, es]
