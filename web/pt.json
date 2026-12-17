@@ -115,8 +115,12 @@
  },
  "app": {
   "activeSessionsLabel": "Sessões ativas:",
+  "brand": "Hermes Agent",
   "closeModelTools": "Fechar modelo e ferramentas",
   "closeNavigation": "Fechar navegação",
+  "dashboardMovingMachineReady": "Pronto",
+  "dashboardMovingMachineStarting": "A iniciar",
+  "dismiss": "Fechar",
   "gatewayStatusLabel": "Estado do gateway:",
   "gatewayStrip": {
    "failed": "Falha ao iniciar",
@@ -134,6 +138,7 @@
    "keys": "Chaves",
    "logs": "Registos",
    "models": "Modelos",
+   "plugins": "Plugins",
    "profiles": "perfis: multiagentes",
    "sessions": "Sessões",
    "skills": "Competências"
@@ -141,6 +146,7 @@
   "navigation": "Navegação",
   "openDocumentation": "Abrir documentação num novo separador",
   "openNavigation": "Abrir navegação",
+  "pluginNavSection": "Plugins",
   "sessionsActiveCount": "{count} ativa(s)",
   "statusOverview": "Visão geral do estado",
   "system": "Sistema"
@@ -212,6 +218,7 @@
    "memory": "Memória",
    "security": "Segurança",
    "stt": "Fala para texto",
+   "terminal": "Terminal",
    "tts": "Texto para fala",
    "voice": "Voz"
   },
@@ -332,6 +339,7 @@
   "archiveBoardConfirm": "Arquivar o quadro '{name}'? Será movido para boards/_archived/ para que possa recuperá-lo mais tarde. As tarefas deste quadro deixarão de aparecer em qualquer parte da interface.",
   "archiveBoardTitle": "Arquivar este quadro",
   "assignee": "Responsável",
+  "assigneeLabel": "Responsável",
   "assigneePlaceholder": "responsável",
   "attention": "Atenção",
   "block": "Bloquear",
@@ -375,6 +383,7 @@
   "confirmDone": "Marcar esta tarefa como concluída? A reivindicação do worker é libertada e os filhos dependentes ficam prontos.",
   "copied": "Copiado",
   "copyCommand": "Copiar comando para a área de transferência",
+  "create": "Criar",
   "createBoard": "Criar quadro",
   "createTask": "Criar tarefa nesta coluna",
   "createdBy": "Criado por",
@@ -444,6 +453,7 @@
   "showAllAttempts": "Mostrar todas as tentativas",
   "showArchived": "Mostrar arquivados",
   "skills": "Competências",
+  "skillsLabel": "Skills",
   "skillsPlaceholder": "competências (opcional, separadas por vírgulas): translation, github-code-review",
   "slugHint": "— minúsculas, hífenes, p. ex. atm10-server",
   "status": "Estado",
@@ -451,6 +461,7 @@
   "switchAfterCreate": "Mudar para este quadro após o criar",
   "taskCreatedWarning": "Tarefa criada, mas: ",
   "taskNeedsAttention": "1 tarefa precisa de atenção",
+  "taskTitleLabel": "Título",
   "taskTitlePlaceholder": "Título da nova tarefa…",
   "tasksNeedAttention": "tarefas precisam de atenção",
   "triagePlaceholder": "Ideia aproximada — a IA irá especificá-la…",
@@ -486,6 +497,7 @@
   "noModelsData": "Sem dados de utilização de modelos para este período",
   "sessions": "sessões",
   "startSession": "Inicie uma sessão para ver os dados de modelos aqui",
+  "tokens": "tokens",
   "toolCalls": "chamadas a ferramentas"
  },
  "oauth": {
@@ -533,6 +545,7 @@
   "authRequired": "Autenticação necessária",
   "authRequiredHint": "Execute este comando para autenticar:",
   "autoUpdate": "Atualização automática",
+  "catalogInstallBtn": "Instalar",
   "contextEngineLabel": "Motor de contexto",
   "dashboardSlots": "Slots do dashboard",
   "disableRuntime": "Desativar",
@@ -571,6 +584,8 @@
   "versionBadge": "Versão"
  },
  "profiles": {
+  "actions": "Ações",
+  "activeBadge": "ativa",
   "allProfiles": "Perfis",
   "cloneFrom": "Clonar a partir do perfil",
   "cloneFromNone": "Nenhum (vazio)",
@@ -581,6 +596,7 @@
   "created": "Criado",
   "defaultBadge": "predefinido",
   "deleted": "Eliminado",
+  "description": "Descrição",
   "editSoul": "Editar SOUL.md",
   "invalidName": "Nome de perfil inválido",
   "model": "Modelo",
@@ -656,6 +672,7 @@
   "disabledForCli": "Desativado para CLI",
   "enabledOf": "{enabled}/{total} ativadas",
   "filters": "Filtros",
+  "loadWhat": "skills",
   "more": "+{count} mais",
   "noDescription": "Sem descrição disponível.",
   "noSkills": "Nenhuma competência encontrada. As competências são carregadas de ~/.hermes/skills/",

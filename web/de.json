@@ -107,6 +107,7 @@
   "perDayAvg": "/Tag Ø",
   "perModelBreakdown": "Aufschlüsselung pro Modell",
   "period": "Zeitraum:",
+  "skill": "Skill",
   "startSession": "Starte eine Sitzung, um hier Analysen zu sehen",
   "topSkills": "Top-Skills",
   "total": "Gesamt",
@@ -115,8 +116,12 @@
  },
  "app": {
   "activeSessionsLabel": "Aktive Sitzungen:",
+  "brand": "Hermes Agent",
   "closeModelTools": "Modell und Werkzeuge schließen",
   "closeNavigation": "Navigation schließen",
+  "dashboardMovingMachineReady": "Bereit",
+  "dashboardMovingMachineStarting": "Wird gestartet",
+  "dismiss": "Schließen",
   "gatewayStatusLabel": "Gateway-Status:",
   "gatewayStrip": {
    "failed": "Start fehlgeschlagen",
@@ -134,12 +139,17 @@
    "keys": "Schlüssel",
    "logs": "Protokolle",
    "models": "Modelle",
+   "plugins": "Plugins",
    "profiles": "Profile : Multi-Agenten",
-   "sessions": "Sitzungen"
+   "sessions": "Sitzungen",
+   "skills": "Skills"
   },
   "openDocumentation": "Dokumentation in neuem Tab öffnen",
   "openNavigation": "Navigation öffnen",
+  "pluginNavSection": "Plugins",
   "sessionsActiveCount": "{count} aktiv",
+  "sharedMetricsOff": "Nein, danke",
+  "sharedMetricsShare": "Mit Nous teilen",
   "statusOverview": "Statusübersicht"
  },
  "channelsCatalog": {
@@ -198,6 +208,7 @@
  },
  "config": {
   "categories": {
+   "agent": "Agent",
    "auxiliary": "Hilfs",
    "compression": "Komprimierung",
    "display": "Anzeige",
@@ -206,6 +217,7 @@
    "memory": "Speicher",
    "security": "Sicherheit",
    "stt": "Sprache-zu-Text",
+   "terminal": "Terminal",
    "tts": "Text-zu-Sprache",
    "voice": "Stimme"
   },
@@ -234,7 +246,9 @@
   "confirmDeleteTitle": "Geplante Aufgabe löschen?",
   "deliverTo": "Zustellen an",
   "delivery": {
-   "local": "Lokal"
+   "email": "E-Mail",
+   "local": "Lokal",
+   "needsHomeChannel": "zuerst einen Home-Channel festlegen"
   },
   "last": "Zuletzt",
   "namePlaceholder": "z. B. Tägliche Zusammenfassung",
@@ -328,9 +342,11 @@
   "archiveBoardConfirm": "Board „{name}“ archivieren? Es wird nach boards/_archived/ verschoben, sodass du es später wiederherstellen kannst. Aufgaben auf diesem Board erscheinen nirgendwo mehr in der UI.",
   "archiveBoardTitle": "Dieses Board archivieren",
   "assignee": "Zuständige Person",
+  "assigneeLabel": "Zuständig",
   "assigneePlaceholder": "Zuständige Person",
   "attention": "Achtung",
   "block": "Blockieren",
+  "boardSettings": "Einstellungen",
   "boardSwitcherHint": "Mit Boards kannst du voneinander unabhängige Arbeitsabläufe trennen",
   "cancel": "Abbrechen",
   "children": "Untergeordnet:",
@@ -368,6 +384,7 @@
   "confirmDone": "Diese Aufgabe als erledigt markieren? Der Anspruch des Workers wird freigegeben und abhängige untergeordnete Aufgaben werden bereit.",
   "copied": "Kopiert",
   "copyCommand": "Befehl in die Zwischenablage kopieren",
+  "create": "Erstellen",
   "createBoard": "Board erstellen",
   "createTask": "Aufgabe in dieser Spalte erstellen",
   "createdBy": "Erstellt von",
@@ -426,6 +443,7 @@
   "result": "Ergebnis",
   "runHistory": "Ausführungsverlauf",
   "save": "Speichern",
+  "saving": "Speichern…",
   "search": "Suchen",
   "selectForBulk": "Für Bulk-Aktionen auswählen",
   "selected": "ausgewählt",
@@ -435,13 +453,16 @@
   "showAllAttempts": "Alle Versuche anzeigen",
   "showArchived": "Archivierte anzeigen",
   "skills": "Fähigkeiten",
+  "skillsLabel": "Skills",
   "skillsPlaceholder": "Fähigkeiten (optional, kommagetrennt): translation, github-code-review",
   "slugHint": "— Kleinbuchstaben, Bindestriche, z. B. atm10-server",
   "specifier": "Specifier",
+  "status": "Status",
   "suspectedHallucinatedReferences": "⚠ Text verweist auf Phantom-Karten-IDs",
   "switchAfterCreate": "Nach dem Erstellen zu diesem Board wechseln",
   "taskCreatedWarning": "Aufgabe erstellt, aber: ",
   "taskNeedsAttention": "1 Aufgabe benötigt Aufmerksamkeit",
+  "taskTitleLabel": "Titel",
   "taskTitlePlaceholder": "Titel der neuen Aufgabe…",
   "tasksNeedAttention": "Aufgaben benötigen Aufmerksamkeit",
   "triagePlaceholder": "Grobe Idee — die KI wird die Spezifikation erstellen…",
@@ -525,6 +546,8 @@
   "authRequired": "Authentifizierung erforderlich",
   "authRequiredHint": "Führe diesen Befehl aus, um dich zu authentifizieren:",
   "autoUpdate": "Automatisch aktualisieren",
+  "catalogInstallBtn": "Installieren",
+  "catalogUpdateBtn": "Update verfügbar",
   "contextEngineLabel": "Kontext-Engine",
   "dashboardSlots": "Dashboard-Slots",
   "disableRuntime": "Deaktivieren",
@@ -562,6 +585,8 @@
   "updatingAll": "Plugins werden aktualisiert…"
  },
  "profiles": {
+  "actions": "Aktionen",
+  "activeBadge": "aktiv",
   "allProfiles": "Profile",
   "cloneFrom": "Konfiguration klonen von",
   "cloneFromNone": "Keine (leer)",
@@ -572,9 +597,13 @@
   "created": "Erstellt",
   "defaultBadge": "Standard",
   "deleted": "Gelöscht",
+  "description": "Beschreibung",
+  "editModel": "Modell wechseln",
   "editSoul": "SOUL.md bearbeiten",
+  "generating": "Wird generiert…",
   "invalidName": "Ungültiger Profilname",
   "model": "Modell",
+  "name": "Name",
   "namePlaceholder": "z. B. coder, writer usw.",
   "nameRequired": "Name ist erforderlich",
   "nameRule": "Nur Kleinbuchstaben, Ziffern, _ und -; muss mit einem Buchstaben oder einer Ziffer beginnen; maximal 64 Zeichen.",
@@ -584,9 +613,11 @@
   "rename": "Umbenennen",
   "renamed": "Umbenannt",
   "saveSoul": "SOUL speichern",
+  "skills": "Skills",
   "soulPlaceholder": "# Wie sich dieser Agent verhalten soll…",
   "soulSaved": "SOUL.md gespeichert",
-  "soulSection": "SOUL.md (Persönlichkeit / System-Prompt)"
+  "soulSection": "SOUL.md (Persönlichkeit / System-Prompt)",
+  "unfinishedDelete": "Löschen nicht abgeschlossen"
  },
  "sessions": {
   "anySource": "Beliebige Quelle",
@@ -643,6 +674,7 @@
   "disabledForCli": "Für CLI deaktiviert",
   "enabledOf": "{enabled}/{total} aktiviert",
   "filters": "Filter",
+  "loadWhat": "skills",
   "more": "+{count} weitere",
   "noDescription": "Keine Beschreibung verfügbar.",
   "noSkills": "Keine Skills gefunden. Skills werden aus ~/.hermes/skills/ geladen",
@@ -652,6 +684,7 @@
   "searchPlaceholder": "Skills und Toolsets suchen...",
   "setupNeeded": "Einrichtung erforderlich",
   "skillCount": "{count} Skill{s}",
+  "title": "Skills",
   "toolsetLabel": "{name} Toolset"
  },
  "status": {
@@ -660,8 +693,10 @@
   "actionFinishedOwed": "Aktualisiert, aber noch offen (`hermes update` erneut ausführen, um abzuschließen)",
   "actions": "Aktionen",
   "activeSessions": "Aktive Sitzungen",
+  "agent": "Agent",
   "connected": "Verbunden",
   "connectedPlatforms": "Verbundene Plattformen",
+  "disabled": "Deaktiviert",
   "disconnected": "Getrennt",
   "error": "Fehler",
   "failed": "Fehlgeschlagen",
@@ -681,6 +716,7 @@
   "starting": "Startet",
   "stopped": "Gestoppt",
   "updateHermes": "Hermes aktualisieren",
+  "updateHermesConfirmNow": "Jetzt aktualisieren",
   "updatingHermes": "Hermes wird aktualisiert…",
   "waitingForOutput": "Warte auf Ausgabe…"
  },
@@ -691,6 +727,7 @@
   "noProvider": "keiner — nur integriert"
  },
  "theme": {
+  "fontDefault": "Standard des Themes",
   "switchTheme": "Design wechseln",
   "title": "Design"
  }

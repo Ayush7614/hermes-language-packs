@@ -115,8 +115,13 @@
  },
  "app": {
   "activeSessionsLabel": "Sesiones activas:",
+  "brand": "Hermes Agent",
   "closeModelTools": "Cerrar modelo y herramientas",
   "closeNavigation": "Cerrar navegación",
+  "dashboardMovingMachineDown": "Sin conexión",
+  "dashboardMovingMachineReady": "Lista",
+  "dashboardMovingMachineStarting": "Iniciando",
+  "dismiss": "Descartar",
   "gatewayStatusLabel": "Estado del Gateway:",
   "gatewayStrip": {
    "failed": "Inicio fallido",
@@ -144,6 +149,9 @@
   "openNavigation": "Abrir navegación",
   "pluginNavSection": "Complementos",
   "sessionsActiveCount": "{count} activas",
+  "sharedMetricsDetails": "Detalles",
+  "sharedMetricsOff": "No, gracias",
+  "sharedMetricsShare": "Compartir con Nous",
   "statusOverview": "Resumen de estado",
   "system": "Sistema"
  },
@@ -214,6 +222,7 @@
    "memory": "Memoria",
    "security": "Seguridad",
    "stt": "Voz a texto",
+   "terminal": "Terminal",
    "tts": "Texto a voz",
    "voice": "Voz"
   },
@@ -241,6 +250,10 @@
   "confirmDeleteMessage": "Esto elimina la tarea de la programación. No se puede deshacer.",
   "confirmDeleteTitle": "¿Eliminar tarea programada?",
   "deliverTo": "Entregar a",
+  "delivery": {
+   "email": "Correo electrónico",
+   "needsHomeChannel": "configura primero un canal principal"
+  },
   "last": "Última",
   "nameOptional": "Nombre (opcional)",
   "namePlaceholder": "p. ej. Resumen diario",
@@ -334,10 +347,12 @@
   "archiveBoardConfirm": "¿Archivar el tablero '{name}'? Se moverá a boards/_archived/ para que puedas recuperarlo más tarde. Las tareas de este tablero ya no aparecerán en ninguna parte de la UI.",
   "archiveBoardTitle": "Archivar este tablero",
   "assignee": "Asignado a",
+  "assigneeLabel": "Responsable",
   "assigneePlaceholder": "asignado",
   "attention": "Atención",
   "block": "Bloquear",
   "board": "Tablero",
+  "boardSettings": "Configuración",
   "boardSwitcherHint": "Los tableros te permiten separar flujos de trabajo no relacionados",
   "bulkFailed": "Lote: ",
   "cancel": "Cancelar",
@@ -377,6 +392,7 @@
   "confirmDone": "¿Marcar esta tarea como hecha? Se libera el reclamo del worker y los hijos dependientes pasan a estar listos.",
   "copied": "Copiado",
   "copyCommand": "Copiar comando al portapapeles",
+  "create": "Crear",
   "createBoard": "Crear tablero",
   "createTask": "Crear tarea en esta columna",
   "createdBy": "Creado por",
@@ -434,8 +450,10 @@
   "reloadView": "Recargar vista",
   "removeDependency": "Eliminar dependencia",
   "renderingError": "La pestaña Kanban tuvo un error de renderizado",
+  "result": "Resultado",
   "runHistory": "Historial de ejecuciones",
   "save": "Guardar",
+  "saving": "Guardando…",
   "search": "Buscar",
   "selectForBulk": "Seleccionar para acciones por lotes",
   "selected": "seleccionado(s)",
@@ -445,6 +463,7 @@
   "showAllAttempts": "Mostrar todos los intentos",
   "showArchived": "Mostrar archivados",
   "skills": "Habilidades",
+  "skillsLabel": "Skills",
   "skillsPlaceholder": "habilidades (opcional, separadas por comas): translation, github-code-review",
   "slugHint": "— minúsculas, guiones, p. ej. atm10-server",
   "status": "Estado",
@@ -452,6 +471,7 @@
   "switchAfterCreate": "Cambiar a este tablero tras crearlo",
   "taskCreatedWarning": "Tarea creada, pero: ",
   "taskNeedsAttention": "1 tarea requiere atención",
+  "taskTitleLabel": "Título",
   "taskTitlePlaceholder": "Título de la nueva tarea…",
   "tasksNeedAttention": "tareas requieren atención",
   "triagePlaceholder": "Idea aproximada — la IA la especificará…",
@@ -462,6 +482,7 @@
   "untitled": "(sin título)",
   "warning": "Advertencia",
   "workerLog": "Registro del worker",
+  "workspace": "Espacio de trabajo",
   "workspacePathDir": "ruta del workspace (obligatoria, p. ej. ~/projects/my-app)",
   "workspacePathOptional": "ruta del workspace (opcional, derivada del asignado si está vacía)",
   "wsAuthFailed": "Error de autenticación de WebSocket — recarga la página para refrescar el token de sesión."
@@ -486,6 +507,7 @@
   "noModelsData": "No hay datos de uso de modelos para este período",
   "sessions": "sesiones",
   "startSession": "Inicia una sesión para ver datos de modelos aquí",
+  "tokens": "tokens",
   "toolCalls": "llamadas de herramientas"
  },
  "oauth": {
@@ -533,6 +555,8 @@
   "authRequired": "Autenticación requerida",
   "authRequiredHint": "Ejecuta este comando para autenticarte:",
   "autoUpdate": "Actualización automática",
+  "catalogInstallBtn": "Instalar",
+  "catalogUpdateBtn": "Actualización disponible",
   "contextEngineLabel": "Motor de contexto",
   "dashboardSlots": "Slots del panel",
   "disableRuntime": "Deshabilitar",
@@ -571,6 +595,8 @@
   "versionBadge": "Versión"
  },
  "profiles": {
+  "actions": "Acciones",
+  "activeBadge": "activa",
   "allProfiles": "Perfiles",
   "cloneFrom": "Clonar desde el perfil",
   "cloneFromNone": "Ninguno (vacío)",
@@ -581,7 +607,11 @@
   "created": "Creado",
   "defaultBadge": "predeterminado",
   "deleted": "Eliminado",
+  "description": "Descripción",
+  "distribution": "Distribución",
+  "editModel": "Cambiar modelo",
   "editSoul": "Editar SOUL.md",
+  "generating": "Generando…",
   "invalidName": "Nombre de perfil no válido",
   "model": "Modelo",
   "name": "Nombre",
@@ -597,7 +627,8 @@
   "skills": "Habilidades",
   "soulPlaceholder": "# Cómo debe comportarse este agente…",
   "soulSaved": "SOUL.md guardado",
-  "soulSection": "SOUL.md (personalidad / prompt del sistema)"
+  "soulSection": "SOUL.md (personalidad / prompt del sistema)",
+  "unfinishedDelete": "Eliminación sin terminar"
  },
  "sessions": {
   "anySource": "Cualquier origen",
@@ -655,6 +686,7 @@
   "disabledForCli": "Deshabilitado para CLI",
   "enabledOf": "{enabled}/{total} habilitados",
   "filters": "Filtros",
+  "loadWhat": "skills",
   "more": "+{count} más",
   "noDescription": "No hay descripción disponible.",
   "noSkills": "No se encontraron habilidades. Las habilidades se cargan desde ~/.hermes/skills/",
@@ -677,13 +709,16 @@
   "agent": "Agente",
   "connected": "Conectado",
   "connectedPlatforms": "Plataformas conectadas",
+  "disabled": "Desactivado",
   "disconnected": "Desconectado",
+  "error": "Error",
   "failed": "Fallido",
   "gatewayFailedToStart": "El Gateway no pudo iniciarse",
   "lastUpdate": "Última actualización",
   "noneRunning": "Ninguno",
   "notRunning": "No en ejecución",
   "platformDisconnected": "desconectado",
+  "platformError": "error",
   "recentSessions": "Sesiones recientes",
   "restartGateway": "Reiniciar Gateway",
   "restartingGateway": "Reiniciando gateway…",
@@ -694,6 +729,7 @@
   "starting": "Iniciando",
   "stopped": "Detenido",
   "updateHermes": "Actualizar Hermes",
+  "updateHermesConfirmNow": "Actualizar ahora",
   "updatingHermes": "Actualizando Hermes…",
   "waitingForOutput": "Esperando salida…"
  },
@@ -704,6 +740,7 @@
   "noProvider": "ninguno — solo integrada"
  },
  "theme": {
+  "fontDefault": "Predeterminado del tema",
   "switchTheme": "Cambiar tema",
   "title": "Tema"
  }

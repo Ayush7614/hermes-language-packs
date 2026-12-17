@@ -117,8 +117,13 @@
  },
  "app": {
   "activeSessionsLabel": "Активные сессии:",
+  "brand": "Hermes Agent",
   "closeModelTools": "Закрыть модель и инструменты",
   "closeNavigation": "Закрыть навигацию",
+  "dashboardMovingMachineDown": "Недоступен",
+  "dashboardMovingMachineReady": "Готов",
+  "dashboardMovingMachineStarting": "Запускается",
+  "dismiss": "Закрыть",
   "gatewayStatusLabel": "Статус шлюза:",
   "gatewayStrip": {
    "failed": "Ошибка запуска",
@@ -147,6 +152,9 @@
   "openNavigation": "Открыть навигацию",
   "pluginNavSection": "Плагины",
   "sessionsActiveCount": "{count} активн.",
+  "sharedMetricsDetails": "Подробности",
+  "sharedMetricsOff": "Нет, спасибо",
+  "sharedMetricsShare": "Делиться с Nous",
   "statusOverview": "Обзор статуса",
   "system": "Система"
  },
@@ -179,6 +187,7 @@
   "failedToReveal": "Не удалось показать",
   "failedToToggle": "Не удалось переключить",
   "form": "Форма",
+  "gateway": "Шлюз",
   "general": "Общие",
   "inactive": "неактивно",
   "live": "В сети",
@@ -248,7 +257,8 @@
   "confirmDeleteTitle": "Удалить запланированную задачу?",
   "deliverTo": "Доставить в",
   "delivery": {
-   "local": "Локально"
+   "local": "Локально",
+   "needsHomeChannel": "сначала задайте домашний канал"
   },
   "last": "Последний",
   "nameOptional": "Имя (необязательно)",
@@ -344,10 +354,12 @@
   "archiveBoardConfirm": "Архивировать доску '{name}'? Она будет перемещена в boards/_archived/, чтобы её можно было восстановить позже. Задачи этой доски больше не будут отображаться нигде в интерфейсе.",
   "archiveBoardTitle": "Архивировать эту доску",
   "assignee": "Исполнитель",
+  "assigneeLabel": "Исполнитель",
   "assigneePlaceholder": "исполнитель",
   "attention": "Внимание",
   "block": "Заблокировать",
   "board": "Доска",
+  "boardSettings": "Настройки",
   "boardSwitcherHint": "Доски позволяют разделять не связанные между собой потоки работы",
   "bulkFailed": "Массовая операция: ",
   "cancel": "Отмена",
@@ -387,6 +399,7 @@
   "confirmDone": "Отметить эту задачу как выполненную? Захват воркера будет освобождён, а зависимые потомки станут готовыми.",
   "copied": "Скопировано",
   "copyCommand": "Скопировать команду в буфер обмена",
+  "create": "Создать",
   "createBoard": "Создать доску",
   "createTask": "Создать задачу в этой колонке",
   "createdBy": "Создал",
@@ -447,6 +460,7 @@
   "result": "Результат",
   "runHistory": "История запусков",
   "save": "Сохранить",
+  "saving": "Сохранение…",
   "search": "Поиск",
   "selectForBulk": "Выбрать для массовых действий",
   "selected": "выбрано",
@@ -456,6 +470,7 @@
   "showAllAttempts": "Показать все попытки",
   "showArchived": "Показать архив",
   "skills": "Навыки",
+  "skillsLabel": "Навыки",
   "skillsPlaceholder": "навыки (необязательно, через запятую): translation, github-code-review",
   "slugHint": "— строчные буквы, дефисы, например atm10-server",
   "status": "Статус",
@@ -463,6 +478,7 @@
   "switchAfterCreate": "Переключиться на эту доску после создания",
   "taskCreatedWarning": "Задача создана, но: ",
   "taskNeedsAttention": "1 задача требует внимания",
+  "taskTitleLabel": "Заголовок",
   "taskTitlePlaceholder": "Название новой задачи…",
   "tasksNeedAttention": "задач(и) требуют внимания",
   "triagePlaceholder": "Черновая идея — ИИ её проспецифицирует…",
@@ -546,6 +562,8 @@
   "authRequired": "Требуется аутентификация",
   "authRequiredHint": "Выполните эту команду для аутентификации:",
   "autoUpdate": "Автообновление",
+  "catalogInstallBtn": "Установить",
+  "catalogUpdateBtn": "Доступно обновление",
   "contextEngineLabel": "Движок контекста",
   "dashboardSlots": "Слоты панели",
   "disableRuntime": "Отключить",
@@ -584,6 +602,8 @@
   "versionBadge": "Версия"
  },
  "profiles": {
+  "actions": "Действия",
+  "activeBadge": "активен",
   "allProfiles": "Профили",
   "cloneFrom": "Клонировать конфигурацию из профиля",
   "cloneFromNone": "Нет (пусто)",
@@ -594,7 +614,10 @@
   "created": "Создан",
   "defaultBadge": "по умолчанию",
   "deleted": "Удалён",
+  "description": "Описание",
+  "editModel": "Сменить модель",
   "editSoul": "Редактировать SOUL.md",
+  "generating": "Генерация…",
   "invalidName": "Недопустимое имя профиля",
   "model": "Модель",
   "name": "Имя",
@@ -610,7 +633,8 @@
   "skills": "Навыки",
   "soulPlaceholder": "# Как должен вести себя этот агент…",
   "soulSaved": "SOUL.md сохранён",
-  "soulSection": "SOUL.md (личность / системный промпт)"
+  "soulSection": "SOUL.md (личность / системный промпт)",
+  "unfinishedDelete": "Удаление не завершено"
  },
  "sessions": {
   "anySource": "Любой источник",
@@ -669,6 +693,7 @@
   "disabledForCli": "Отключено для CLI",
   "enabledOf": "{enabled}/{total} включено",
   "filters": "Фильтры",
+  "loadWhat": "навыки",
   "more": "+{count} ещё",
   "noDescription": "Описание отсутствует.",
   "noSkills": "Навыки не найдены. Навыки загружаются из ~/.hermes/skills/",
@@ -691,6 +716,7 @@
   "agent": "Агент",
   "connected": "Подключено",
   "connectedPlatforms": "Подключённые платформы",
+  "disabled": "Отключён",
   "disconnected": "Отключено",
   "error": "Ошибка",
   "failed": "Сбой",
@@ -711,6 +737,7 @@
   "starting": "Запуск",
   "stopped": "Остановлено",
   "updateHermes": "Обновить Hermes",
+  "updateHermesConfirmNow": "Обновить сейчас",
   "updatingHermes": "Обновление Hermes…",
   "waitingForOutput": "Ожидание вывода…"
  },
@@ -721,6 +748,7 @@
   "noProvider": "нет — только встроенная"
  },
  "theme": {
+  "fontDefault": "Цвет темы",
   "switchTheme": "Сменить тему",
   "title": "Тема"
  }

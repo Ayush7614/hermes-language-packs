@@ -101,6 +101,7 @@
   "input": "Inset",
   "lastUsed": "Laas Gebruik",
   "loads": "Agent Gelaai",
+  "model": "Model",
   "noUsageData": "Geen gebruiksdata vir hierdie tydperk nie",
   "output": "Uitset",
   "perDayAvg": "/dag gem.",
@@ -115,8 +116,12 @@
  },
  "app": {
   "activeSessionsLabel": "Aktiewe Sessies:",
+  "brand": "Hermes Agent",
   "closeModelTools": "Maak model en gereedskap toe",
   "closeNavigation": "Maak navigasie toe",
+  "dashboardMovingMachineReady": "Gereed",
+  "dashboardMovingMachineStarting": "Begin",
+  "dismiss": "Maak toe",
   "gatewayStatusLabel": "Gateway-status:",
   "gatewayStrip": {
    "failed": "Begin het misluk",
@@ -126,12 +131,14 @@
    "stopped": "Gestop"
   },
   "modelToolsSheetSubtitle": "& gereedskap",
+  "modelToolsSheetTitle": "Model",
   "nav": {
    "analytics": "Analise",
    "chat": "Klets",
    "config": "Konfigurasie",
    "documentation": "Dokumentasie",
    "keys": "Sleutels",
+   "logs": "Logboeke",
    "models": "Modelle",
    "plugins": "Inproppe",
    "profiles": "profiele : multi-agente",
@@ -204,6 +211,7 @@
  },
  "config": {
   "categories": {
+   "agent": "Agent",
    "auxiliary": "Hulpmiddels",
    "browser": "Blaaier",
    "compression": "Kompressie",
@@ -338,6 +346,7 @@
   "archiveBoardConfirm": "Argiveer bord '{name}'? Dit sal na boards/_archived/ geskuif word sodat u dit later kan herstel. Take op hierdie bord sal nie meer in die UI verskyn nie.",
   "archiveBoardTitle": "Argiveer hierdie bord",
   "assignee": "Toegewysde",
+  "assigneeLabel": "Toegewysde",
   "assigneePlaceholder": "toegewysde",
   "attention": "Aandag",
   "block": "Blokkeer",
@@ -380,6 +389,7 @@
   "confirmDone": "Merk hierdie taak as klaar? Die werker se eis word vrygestel en afhanklike kinders word gereed.",
   "copied": "Gekopieer",
   "copyCommand": "Kopieer opdrag na knipbord",
+  "create": "Skep",
   "createBoard": "Skep bord",
   "createTask": "Skep taak in hierdie kolom",
   "createdBy": "Geskep deur",
@@ -449,13 +459,16 @@
   "showAllAttempts": "Wys alle pogings",
   "showArchived": "Wys gearchiveerde",
   "skills": "Vaardighede",
+  "skillsLabel": "Vaardighede",
   "skillsPlaceholder": "vaardighede (opsioneel, kommageskei): translation, github-code-review",
   "slugHint": "— kleinletters, koppeltekens, bv. atm10-server",
   "specifier": "spesifiseerder",
+  "status": "Status",
   "suspectedHallucinatedReferences": "⚠ Teks het na spook-kaart-ID's verwys",
   "switchAfterCreate": "Skakel oor na hierdie bord nadat dit geskep is",
   "taskCreatedWarning": "Taak geskep, maar: ",
   "taskNeedsAttention": "1 taak benodig aandag",
+  "taskTitleLabel": "Titel",
   "taskTitlePlaceholder": "Nuwe taaktitel…",
   "tasksNeedAttention": "take benodig aandag",
   "tenant": "Huurder",
@@ -481,7 +494,8 @@
   "file": "Lêer",
   "level": "Vlak",
   "lines": "Reëls",
-  "noLogLines": "Geen logreëls gevind nie"
+  "noLogLines": "Geen logreëls gevind nie",
+  "title": "Logboeke"
  },
  "models": {
   "apiCalls": "API-oproepe",
@@ -491,6 +505,7 @@
   "noModelsData": "Geen modelgebruiksdata vir hierdie tydperk nie",
   "sessions": "sessies",
   "startSession": "Begin 'n sessie om modeldata hier te sien",
+  "tokens": "tokens",
   "toolCalls": "gereedskap-oproepe"
  },
  "oauth": {
@@ -538,6 +553,7 @@
   "authRequired": "Verifikasie vereis",
   "authRequiredHint": "Voer hierdie opdrag uit om te verifieer:",
   "autoUpdate": "Outo-bywerk",
+  "catalogInstallBtn": "Installeer",
   "contextEngineLabel": "Konteks-enjin",
   "dashboardSlots": "Dashboard-gleuwe",
   "disableRuntime": "Deaktiveer",
@@ -576,6 +592,8 @@
   "versionBadge": "Weergawe"
  },
  "profiles": {
+  "actions": "Aksies",
+  "activeBadge": "aktief",
   "allProfiles": "Profiele",
   "cloneFrom": "Kloon konfigurasie vanaf profiel",
   "cloneFromNone": "Geen (leeg)",
@@ -586,8 +604,10 @@
   "created": "Geskep",
   "defaultBadge": "verstek",
   "deleted": "Geskrap",
+  "description": "Beskrywing",
   "editSoul": "Wysig SOUL.md",
   "invalidName": "Ongeldige profielnaam",
+  "model": "Model",
   "name": "Naam",
   "namePlaceholder": "bv. coder, writer, ens.",
   "nameRequired": "Naam word vereis",
@@ -659,6 +679,7 @@
   "categories": "Kategorieë",
   "disabledForCli": "Gedeaktiveer vir CLI",
   "enabledOf": "{enabled}/{total} geaktiveer",
+  "loadWhat": "vaardighede",
   "more": "+{count} meer",
   "noDescription": "Geen beskrywing beskikbaar nie.",
   "noSkills": "Geen vaardighede gevind nie. Vaardighede word gelaai uit ~/.hermes/skills/",
@@ -678,6 +699,7 @@
   "actionFinishedOwed": "Bygewerk, maar nog uitstaande (voer `hermes update` weer uit om klaar te maak)",
   "actions": "Aksies",
   "activeSessions": "Aktiewe Sessies",
+  "agent": "Agent",
   "connected": "Gekoppel",
   "connectedPlatforms": "Gekoppelde Platforms",
   "disconnected": "Ontkoppel",

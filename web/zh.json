@@ -117,8 +117,13 @@
  },
  "app": {
   "activeSessionsLabel": "活跃会话：",
+  "brand": "Hermes Agent",
   "closeModelTools": "关闭模型与工具",
   "closeNavigation": "关闭导航",
+  "dashboardMovingMachineDown": "离线",
+  "dashboardMovingMachineReady": "就绪",
+  "dashboardMovingMachineStarting": "正在启动",
+  "dismiss": "关闭",
   "gatewayStatusLabel": "网关状态：",
   "gatewayStrip": {
    "failed": "启动失败",
@@ -148,6 +153,9 @@
   "openNavigation": "打开导航",
   "pluginNavSection": "插件",
   "sessionsActiveCount": "{count} 个活跃",
+  "sharedMetricsDetails": "详情",
+  "sharedMetricsOff": "不用了",
+  "sharedMetricsShare": "分享给 Nous",
   "statusOverview": "状态概览",
   "system": "系统",
   "webUi": "管理面板"
@@ -181,6 +189,7 @@
   "failedToReveal": "显示失败",
   "failedToToggle": "切换失败",
   "form": "表单",
+  "gateway": "网关",
   "general": "通用",
   "inactive": "未激活",
   "live": "在线",
@@ -251,7 +260,8 @@
   "deliverTo": "投递至",
   "delivery": {
    "email": "邮件",
-   "local": "本地"
+   "local": "本地",
+   "needsHomeChannel": "请先设置主频道"
   },
   "last": "上次",
   "nameOptional": "名称（可选）",
@@ -347,10 +357,12 @@
   "archiveBoardConfirm": "归档看板 '{name}'？它将被移动到 boards/_archived/ 以便稍后恢复。此看板上的任务将不再出现在 UI 中的任何地方。",
   "archiveBoardTitle": "归档此看板",
   "assignee": "负责人",
+  "assigneeLabel": "负责人",
   "assigneePlaceholder": "负责人",
   "attention": "注意",
   "block": "阻塞",
   "board": "看板",
+  "boardSettings": "设置",
   "boardSwitcherHint": "看板可以将不相关的工作流分开",
   "bulkFailed": "批量操作：",
   "cancel": "取消",
@@ -390,6 +402,7 @@
   "confirmDone": "将此任务标记为完成？工作者将被释放，依赖的子任务将变为就绪。",
   "copied": "已复制",
   "copyCommand": "复制命令到剪贴板",
+  "create": "创建",
   "createBoard": "创建看板",
   "createTask": "在此列创建任务",
   "createdBy": "创建者",
@@ -451,6 +464,7 @@
   "result": "结果",
   "runHistory": "运行历史",
   "save": "保存",
+  "saving": "保存中…",
   "search": "搜索",
   "selectForBulk": "选择以进行批量操作",
   "selected": "已选中",
@@ -460,6 +474,7 @@
   "showAllAttempts": "显示所有尝试",
   "showArchived": "显示已归档",
   "skills": "技能",
+  "skillsLabel": "技能",
   "skillsPlaceholder": "技能（可选，逗号分隔）：翻译、github-code-review",
   "slug": "标识",
   "slugHint": "— 小写字母、连字符，例如 atm10-server",
@@ -469,6 +484,7 @@
   "switchAfterCreate": "创建后切换到此看板",
   "taskCreatedWarning": "任务已创建，但：",
   "taskNeedsAttention": "1 个任务需要关注",
+  "taskTitleLabel": "标题",
   "taskTitlePlaceholder": "新任务标题…",
   "tasksNeedAttention": "个任务需要关注",
   "tenant": "租户",
@@ -553,6 +569,8 @@
   "authRequired": "需要认证",
   "authRequiredHint": "运行此命令以完成认证：",
   "autoUpdate": "自动更新",
+  "catalogInstallBtn": "安装",
+  "catalogUpdateBtn": "有可用更新",
   "contextEngineLabel": "上下文引擎",
   "dashboardSlots": "面板插槽",
   "disableRuntime": "禁用",
@@ -592,6 +610,8 @@
   "versionBadge": "版本"
  },
  "profiles": {
+  "actions": "操作",
+  "activeBadge": "活跃",
   "allProfiles": "多Agent配置列表",
   "cloneFrom": "从配置文件克隆",
   "cloneFromNone": "无（空白）",
@@ -602,7 +622,11 @@
   "created": "已创建",
   "defaultBadge": "默认",
   "deleted": "已删除",
+  "description": "描述",
+  "distribution": "发行版",
+  "editModel": "切换模型",
   "editSoul": "编辑 SOUL.md",
+  "generating": "生成中……",
   "hasEnv": "已配置 env",
   "invalidName": "多Agent配置名称非法",
   "model": "模型",
@@ -619,7 +643,8 @@
   "skills": "技能",
   "soulPlaceholder": "# 这个代理应当如何工作……",
   "soulSaved": "SOUL.md 已保存",
-  "soulSection": "SOUL.md（人格 / 系统提示词）"
+  "soulSection": "SOUL.md（人格 / 系统提示词）",
+  "unfinishedDelete": "删除未完成"
  },
  "sessions": {
   "anySource": "任意来源",
@@ -678,6 +703,7 @@
   "disabledForCli": "CLI 已禁用",
   "enabledOf": "已启用 {enabled}/{total}",
   "filters": "筛选",
+  "loadWhat": "技能",
   "more": "还有 {count} 个",
   "noDescription": "暂无描述。",
   "noSkills": "未找到技能。技能从 ~/.hermes/skills/ 加载",
@@ -700,6 +726,7 @@
   "agent": "代理",
   "connected": "已连接",
   "connectedPlatforms": "已连接平台",
+  "disabled": "已禁用",
   "disconnected": "已断开",
   "error": "错误",
   "failed": "失败",
@@ -721,6 +748,7 @@
   "starting": "启动中",
   "stopped": "已停止",
   "updateHermes": "更新 Hermes",
+  "updateHermesConfirmNow": "立即更新",
   "updatingHermes": "正在更新 Hermes…",
   "waitingForOutput": "等待输出…"
  },
@@ -731,6 +759,7 @@
   "noProvider": "无 — 仅内置"
  },
  "theme": {
+  "fontDefault": "主题默认",
   "switchTheme": "切换主题",
   "title": "主题"
  }

@@ -117,8 +117,13 @@
  },
  "app": {
   "activeSessionsLabel": "使用中工作階段：",
+  "brand": "Hermes Agent",
   "closeModelTools": "關閉模型與工具",
   "closeNavigation": "關閉導覽",
+  "dashboardMovingMachineDown": "離線",
+  "dashboardMovingMachineReady": "就緒",
+  "dashboardMovingMachineStarting": "正在啟動",
+  "dismiss": "關閉",
   "gatewayStatusLabel": "閘道狀態：",
   "gatewayStrip": {
    "failed": "啟動失敗",
@@ -148,6 +153,9 @@
   "openNavigation": "開啟導覽",
   "pluginNavSection": "外掛",
   "sessionsActiveCount": "{count} 個使用中",
+  "sharedMetricsDetails": "詳細資訊",
+  "sharedMetricsOff": "不用了",
+  "sharedMetricsShare": "與 Nous 分享",
   "statusOverview": "狀態總覽",
   "system": "系統",
   "webUi": "管理面板"
@@ -181,6 +189,7 @@
   "failedToReveal": "顯示失敗",
   "failedToToggle": "切換失敗",
   "form": "表單",
+  "gateway": "閘道",
   "general": "一般",
   "inactive": "未啟用",
   "live": "線上",
@@ -250,7 +259,9 @@
   "confirmDeleteTitle": "刪除排程任務？",
   "deliverTo": "傳送至",
   "delivery": {
-   "local": "本機"
+   "email": "電子郵件",
+   "local": "本機",
+   "needsHomeChannel": "請先設定主頻道"
   },
   "last": "上次",
   "nameOptional": "名稱（選填）",
@@ -346,10 +357,12 @@
   "archiveBoardConfirm": "封存看板「{name}」？看板將會移至 boards/_archived/，以便日後復原。此看板上的任務將不再出現在 UI 中的任何位置。",
   "archiveBoardTitle": "封存此看板",
   "assignee": "負責人",
+  "assigneeLabel": "負責人",
   "assigneePlaceholder": "負責人",
   "attention": "注意",
   "block": "封鎖",
   "board": "看板",
+  "boardSettings": "設定",
   "boardSwitcherHint": "看板可將不相關的工作流分開",
   "bulkFailed": "批次操作：",
   "cancel": "取消",
@@ -389,6 +402,7 @@
   "confirmDone": "將此任務標記為完成？工作者的領取將被釋放，下層相依任務將變為就緒。",
   "copied": "已複製",
   "copyCommand": "複製指令到剪貼簿",
+  "create": "建立",
   "createBoard": "建立看板",
   "createTask": "在此欄建立任務",
   "createdBy": "建立者",
@@ -450,6 +464,7 @@
   "result": "結果",
   "runHistory": "執行紀錄",
   "save": "儲存",
+  "saving": "儲存中…",
   "search": "搜尋",
   "selectForBulk": "選取以進行批次操作",
   "selected": "已選取",
@@ -459,6 +474,7 @@
   "showAllAttempts": "顯示所有嘗試",
   "showArchived": "顯示已封存",
   "skills": "技能",
+  "skillsLabel": "技能",
   "skillsPlaceholder": "技能（選填，以逗號分隔）：translation、github-code-review",
   "slug": "識別碼",
   "slugHint": "— 小寫字母、連字號，例如 atm10-server",
@@ -468,6 +484,7 @@
   "switchAfterCreate": "建立後切換到此看板",
   "taskCreatedWarning": "任務已建立，但：",
   "taskNeedsAttention": "1 個任務需要關注",
+  "taskTitleLabel": "標題",
   "taskTitlePlaceholder": "新任務標題…",
   "tasksNeedAttention": "個任務需要關注",
   "tenant": "租戶",
@@ -552,6 +569,8 @@
   "authRequired": "需要驗證",
   "authRequiredHint": "執行此指令以完成驗證：",
   "autoUpdate": "自動更新",
+  "catalogInstallBtn": "安裝",
+  "catalogUpdateBtn": "有可用更新",
   "contextEngineLabel": "上下文引擎",
   "dashboardSlots": "面板插槽",
   "disableRuntime": "停用",
@@ -590,6 +609,8 @@
   "versionBadge": "版本"
  },
  "profiles": {
+  "actions": "操作",
+  "activeBadge": "使用中",
   "allProfiles": "設定檔",
   "cloneFrom": "從設定檔複製",
   "cloneFromNone": "無（空白）",
@@ -600,7 +621,10 @@
   "created": "已建立",
   "defaultBadge": "預設",
   "deleted": "已刪除",
+  "description": "描述",
+  "editModel": "切換模型",
   "editSoul": "編輯 SOUL.md",
+  "generating": "生成中……",
   "invalidName": "設定檔名稱無效",
   "model": "模型",
   "name": "名稱",
@@ -616,7 +640,8 @@
   "skills": "技能",
   "soulPlaceholder": "# 此代理應如何運作…",
   "soulSaved": "SOUL.md 已儲存",
-  "soulSection": "SOUL.md（人格 / 系統提示詞）"
+  "soulSection": "SOUL.md（人格 / 系統提示詞）",
+  "unfinishedDelete": "刪除未完成"
  },
  "sessions": {
   "anySource": "任何來源",
@@ -675,6 +700,7 @@
   "disabledForCli": "CLI 已停用",
   "enabledOf": "已啟用 {enabled}/{total}",
   "filters": "篩選",
+  "loadWhat": "技能",
   "more": "還有 {count} 個",
   "noDescription": "無可用描述。",
   "noSkills": "找不到技能。技能由 ~/.hermes/skills/ 載入",
@@ -697,6 +723,7 @@
   "agent": "代理",
   "connected": "已連線",
   "connectedPlatforms": "已連線平台",
+  "disabled": "已停用",
   "disconnected": "已中斷連線",
   "error": "錯誤",
   "failed": "失敗",
@@ -717,6 +744,7 @@
   "starting": "啟動中",
   "stopped": "已停止",
   "updateHermes": "更新 Hermes",
+  "updateHermesConfirmNow": "立即更新",
   "updatingHermes": "正在更新 Hermes…",
   "waitingForOutput": "等待輸出…"
  },
@@ -727,6 +755,7 @@
   "noProvider": "無 — 僅內建"
  },
  "theme": {
+  "fontDefault": "主題預設",
   "switchTheme": "切換主題",
   "title": "主題"
  }

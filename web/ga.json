@@ -5,6 +5,7 @@
   },
   "card": {
    "evidence_label": "Fianaise",
+   "evidence_session_fallback": "seisiún",
    "how_to_reveal": "Conas é a nochtadh",
    "no_evidence": "Níl fianaise ann fós",
    "share_label": "Comhroinn {name}",
@@ -115,8 +116,12 @@
  },
  "app": {
   "activeSessionsLabel": "Seisiúin gníomhacha:",
+  "brand": "Hermes Agent",
   "closeModelTools": "Dún an samhail agus na huirlisí",
   "closeNavigation": "Dún an nascleanúint",
+  "dashboardMovingMachineReady": "Réidh",
+  "dashboardMovingMachineStarting": "Ag tosú",
+  "dismiss": "Ruaig",
   "gatewayStatusLabel": "Stádas an gateway:",
   "gatewayStrip": {
    "failed": "Theip ar an tús",
@@ -135,6 +140,7 @@
    "keys": "Eochracha",
    "logs": "Logaí",
    "models": "Samhlacha",
+   "plugins": "Breiseáin",
    "profiles": "próifílí : il-agents",
    "sessions": "Seisiúin",
    "skills": "Scileanna"
@@ -142,6 +148,7 @@
   "navigation": "Nascleanúint",
   "openDocumentation": "Oscail an doiciméadú i gcluaisín nua",
   "openNavigation": "Oscail an nascleanúint",
+  "pluginNavSection": "Breiseáin",
   "sessionsActiveCount": "{count} gníomhach",
   "statusOverview": "Forbhreathnú stádais",
   "system": "Córas"
@@ -204,6 +211,7 @@
  },
  "config": {
   "categories": {
+   "agent": "Gníomhaire",
    "auxiliary": "Cúntach",
    "browser": "Brabhsálaí",
    "compression": "Comhbhrú",
@@ -338,6 +346,7 @@
   "archiveBoardConfirm": "Cartlannaigh an clár '{name}'? Bogfar é go boards/_archived/ ionas gur féidir é a aisghabháil níos déanaí. Ní bheidh tascanna an chláir seo le feiceáil aon áit san UI a thuilleadh.",
   "archiveBoardTitle": "Cartlannaigh an clár seo",
   "assignee": "Sannaí",
+  "assigneeLabel": "Sannaí",
   "assigneePlaceholder": "sannaí",
   "attention": "Aird",
   "block": "Bac",
@@ -381,6 +390,7 @@
   "confirmDone": "Marcáil an tasc seo mar críochnaithe? Scaoiltear éileamh an worker agus éiríonn leanaí spleácha ready.",
   "copied": "Cóipeáilte",
   "copyCommand": "Cóipeáil ordú chuig an ngearrthaisce",
+  "create": "Cruthaigh",
   "createBoard": "Cruthaigh clár",
   "createTask": "Cruthaigh tasc sa cholún seo",
   "createdBy": "Cruthaithe ag",
@@ -450,6 +460,7 @@
   "showAllAttempts": "Taispeáin gach iarracht",
   "showArchived": "Taispeáin cinn cartlannaithe",
   "skills": "Scileanna",
+  "skillsLabel": "Scileanna",
   "skillsPlaceholder": "scileanna (roghnach, scartha le camóga): translation, github-code-review",
   "slugHint": "— litreacha beaga, fleiscíní, m.sh. atm10-server",
   "status": "Stádas",
@@ -457,6 +468,7 @@
   "switchAfterCreate": "Athraigh chuig an gclár seo tar éis a chruthaithe",
   "taskCreatedWarning": "Cruthaíodh an tasc, ach: ",
   "taskNeedsAttention": "Tá aird ag teastáil ó 1 thasc",
+  "taskTitleLabel": "Teideal",
   "taskTitlePlaceholder": "Teideal taisc nua…",
   "tasksNeedAttention": "tasc ag teastáil aird",
   "triagePlaceholder": "Smaoineamh garbh — déanfaidh AI an spec…",
@@ -491,6 +503,7 @@
   "noModelsData": "Gan sonraí úsáide samhla don tréimhse seo",
   "sessions": "seisiúin",
   "startSession": "Tosaigh seisiún chun sonraí samhla a fheiceáil anseo",
+  "tokens": "comharthaí",
   "toolCalls": "glaonna uirlise"
  },
  "oauth": {
@@ -538,6 +551,7 @@
   "authRequired": "Fíordheimhniú riachtanach",
   "authRequiredHint": "Rith an t-ordú seo chun fíordheimhniú a dhéanamh:",
   "autoUpdate": "Uath-nuashonrú",
+  "catalogInstallBtn": "Suiteáil",
   "contextEngineLabel": "Inneall comhthéacs",
   "dashboardSlots": "Slots an dashboard",
   "disableRuntime": "Díchumasaigh",
@@ -576,6 +590,8 @@
   "versionBadge": "Leagan"
  },
  "profiles": {
+  "actions": "Gníomhartha",
+  "activeBadge": "gníomhach",
   "allProfiles": "Próifílí",
   "cloneFrom": "Clónáil cumraíocht ón bpróifíl",
   "cloneFromNone": "Dada (folamh)",
@@ -586,6 +602,7 @@
   "created": "Cruthaithe",
   "defaultBadge": "réamhshocraithe",
   "deleted": "Scriosta",
+  "description": "Cur síos",
   "editSoul": "Cuir SOUL.md in eagar",
   "invalidName": "Ainm próifíle neamhbhailí",
   "model": "Samhail",
@@ -661,6 +678,7 @@
   "disabledForCli": "Díchumasaithe don CLI",
   "enabledOf": "{enabled}/{total} cumasaithe",
   "filters": "Scagairí",
+  "loadWhat": "scileanna",
   "more": "+{count} eile",
   "noDescription": "Gan cur síos ar fáil.",
   "noSkills": "Níor aimsíodh scileanna. Luchtaítear scileanna ó ~/.hermes/skills/",
@@ -679,6 +697,7 @@
   "actionFinishedOwed": "Nuashonraithe, ach fós le críochnú (rith `hermes update` arís chun é a chríochnú)",
   "actions": "Gníomhartha",
   "activeSessions": "Seisiúin ghníomhacha",
+  "agent": "Gníomhaire",
   "connected": "Ceangailte",
   "connectedPlatforms": "Ardáin cheangailte",
   "disconnected": "Dícheangailte",

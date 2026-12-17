@@ -117,8 +117,13 @@
  },
  "app": {
   "activeSessionsLabel": "アクティブなセッション:",
+  "brand": "Hermes Agent",
   "closeModelTools": "モデルとツールを閉じる",
   "closeNavigation": "ナビゲーションを閉じる",
+  "dashboardMovingMachineDown": "オフライン",
+  "dashboardMovingMachineReady": "待機中",
+  "dashboardMovingMachineStarting": "起動中",
+  "dismiss": "閉じる",
   "gatewayStatusLabel": "ゲートウェイの状態:",
   "gatewayStrip": {
    "failed": "起動に失敗しました",
@@ -147,6 +152,9 @@
   "openNavigation": "ナビゲーションを開く",
   "pluginNavSection": "プラグイン",
   "sessionsActiveCount": "{count} 件アクティブ",
+  "sharedMetricsDetails": "詳細",
+  "sharedMetricsOff": "共有しない",
+  "sharedMetricsShare": "Nous と共有する",
   "statusOverview": "ステータス概要",
   "system": "システム"
  },
@@ -179,6 +187,7 @@
   "failedToReveal": "表示に失敗しました",
   "failedToToggle": "切り替えに失敗しました",
   "form": "フォーム",
+  "gateway": "ゲートウェイ",
   "general": "一般",
   "inactive": "非アクティブ",
   "live": "ライブ",
@@ -248,7 +257,9 @@
   "confirmDeleteTitle": "スケジュールされたジョブを削除しますか？",
   "deliverTo": "配信先",
   "delivery": {
-   "local": "ローカル"
+   "email": "メール",
+   "local": "ローカル",
+   "needsHomeChannel": "先にホームチャンネルを設定してください"
   },
   "last": "前回",
   "nameOptional": "名前 (任意)",
@@ -344,10 +355,12 @@
   "archiveBoardConfirm": "ボード「{name}」をアーカイブしますか？ボードは boards/_archived/ に移動され、後で復元できます。このボード上のタスクは UI のどこにも表示されなくなります。",
   "archiveBoardTitle": "このボードをアーカイブ",
   "assignee": "担当者",
+  "assigneeLabel": "担当者",
   "assigneePlaceholder": "担当者",
   "attention": "注意",
   "block": "ブロック",
   "board": "ボード",
+  "boardSettings": "設定",
   "boardSwitcherHint": "ボードを使うと、関連のない作業の流れを分けられます",
   "bulkFailed": "一括処理: ",
   "cancel": "キャンセル",
@@ -387,6 +400,7 @@
   "confirmDone": "このタスクを完了にしますか？ワーカーの取得は解放され、依存している子タスクが ready になります。",
   "copied": "コピーしました",
   "copyCommand": "コマンドをクリップボードにコピー",
+  "create": "作成",
   "createBoard": "ボードを作成",
   "createTask": "この列にタスクを作成",
   "createdBy": "作成者",
@@ -448,6 +462,7 @@
   "result": "結果",
   "runHistory": "実行履歴",
   "save": "保存",
+  "saving": "保存中…",
   "search": "検索",
   "selectForBulk": "一括操作のために選択",
   "selected": "選択中",
@@ -457,6 +472,7 @@
   "showAllAttempts": "すべての試行を表示",
   "showArchived": "アーカイブ済みを表示",
   "skills": "スキル",
+  "skillsLabel": "スキル",
   "skillsPlaceholder": "スキル（任意、カンマ区切り）: translation, github-code-review",
   "slug": "スラッグ",
   "slugHint": "— 小文字とハイフン、例: atm10-server",
@@ -466,6 +482,7 @@
   "switchAfterCreate": "作成後にこのボードへ切り替える",
   "taskCreatedWarning": "タスクは作成されましたが: ",
   "taskNeedsAttention": "1 件のタスクが対応を必要としています",
+  "taskTitleLabel": "タイトル",
   "taskTitlePlaceholder": "新しいタスクのタイトル…",
   "tasksNeedAttention": "件のタスクが対応を必要としています",
   "tenant": "テナント",
@@ -550,6 +567,8 @@
   "authRequired": "認証が必要",
   "authRequiredHint": "認証するには次のコマンドを実行してください:",
   "autoUpdate": "自動更新",
+  "catalogInstallBtn": "インストール",
+  "catalogUpdateBtn": "アップデートあり",
   "contextEngineLabel": "コンテキストエンジン",
   "dashboardSlots": "ダッシュボードスロット",
   "disableRuntime": "無効化",
@@ -588,6 +607,8 @@
   "versionBadge": "バージョン"
  },
  "profiles": {
+  "actions": "操作",
+  "activeBadge": "有効",
   "allProfiles": "プロファイル",
   "cloneFrom": "プロファイルから複製",
   "cloneFromNone": "なし（空）",
@@ -598,7 +619,10 @@
   "created": "作成しました",
   "defaultBadge": "デフォルト",
   "deleted": "削除しました",
+  "description": "説明",
+  "editModel": "モデルを変更",
   "editSoul": "SOUL.md を編集",
+  "generating": "生成中…",
   "invalidName": "無効なプロファイル名",
   "model": "モデル",
   "name": "名前",
@@ -614,7 +638,8 @@
   "skills": "スキル",
   "soulPlaceholder": "# このエージェントの振る舞い…",
   "soulSaved": "SOUL.md を保存しました",
-  "soulSection": "SOUL.md (パーソナリティ / システムプロンプト)"
+  "soulSection": "SOUL.md (パーソナリティ / システムプロンプト)",
+  "unfinishedDelete": "削除が完了していません"
  },
  "sessions": {
   "anySource": "すべてのソース",
@@ -673,6 +698,7 @@
   "disabledForCli": "CLI では無効",
   "enabledOf": "{enabled}/{total} 有効",
   "filters": "フィルター",
+  "loadWhat": "スキル一覧",
   "more": "+{count} 件",
   "noDescription": "説明はありません。",
   "noSkills": "スキルが見つかりません。スキルは ~/.hermes/skills/ から読み込まれます",
@@ -695,6 +721,7 @@
   "agent": "エージェント",
   "connected": "接続済み",
   "connectedPlatforms": "接続済みプラットフォーム",
+  "disabled": "無効",
   "disconnected": "切断",
   "error": "エラー",
   "failed": "失敗",
@@ -715,6 +742,7 @@
   "starting": "起動中",
   "stopped": "停止",
   "updateHermes": "Hermes を更新",
+  "updateHermesConfirmNow": "今すぐ更新",
   "updatingHermes": "Hermes を更新しています…",
   "waitingForOutput": "出力を待機しています…"
  },
@@ -725,6 +753,7 @@
   "noProvider": "なし — 組み込みのみ"
  },
  "theme": {
+  "fontDefault": "テーマの既定",
   "switchTheme": "テーマを切り替え",
   "title": "テーマ"
  }
